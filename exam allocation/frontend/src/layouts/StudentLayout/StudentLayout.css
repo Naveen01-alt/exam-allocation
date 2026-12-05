@@ -1,0 +1,59 @@
+/* ===========================
+   APP WRAPPER - LOCKED VIEWPORT
+=========================== */
+.student-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Locked strictly to screen height, no min-height */
+  width: 100vw; /* Strict width */
+  overflow: hidden; /* PREVENTS THE ENTIRE APP FROM SLIDING/SCROLLING */
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+  position: relative;
+  height: calc(100vh - 72px); /* Strictly the height minus Navbar */
+  width: 100%;
+}
+
+/* ===========================
+   MAIN CONTENT - INNER SCROLL ONLY
+=========================== */
+.main-content {
+  flex: 1;
+  margin-left: 260px; 
+  padding: 32px;
+  background-color: var(--color-bg);
+  
+  /* The magic for fixing the page */
+  height: 100%; 
+  overflow-y: auto; /* Vertical scroll happens ONLY inside this box */
+  overflow-x: hidden; /* Absolutely no horizontal sliding */
+  
+  transition: margin-left var(--transition-normal);
+}
+
+/* Custom modern scrollbar for the main content */
+.main-content::-webkit-scrollbar {
+  width: 8px;
+}
+.main-content::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-lg);
+}
+.main-content::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF; /* Darker on hover */
+}
+
+/* ===========================
+   RESPONSIVE LAYOUT
+=========================== */
+@media (max-width: 992px) {
+  .main-content {
+    margin-left: 0;
+    padding: 24px 16px;
+    /* Extra padding at the bottom for mobile so content isn't cut off */
+    padding-bottom: 40px; 
+  }
+}

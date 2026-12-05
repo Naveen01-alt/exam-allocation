@@ -1,0 +1,560 @@
+/* Seating.css - Enhanced with 3D Isometric View & Modern UI */
+
+.seating-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.seating-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 2.25rem;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e2e8f0;
+  margin-bottom: 2rem;
+}
+
+.seating-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.exam-target {
+  font-size: 1.4rem;
+  color: #0f172a;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.exam-timing {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+.status-badge.allocated {
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 0.85rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.location-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #f8fafc;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.location-icon {
+  font-size: 1.8rem;
+  color: #3b82f6;
+}
+
+.location-info label {
+  display: block;
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.location-info p {
+  font-size: 1.1rem;
+  color: #0f172a;
+  font-weight: 600;
+  margin: 0;
+}
+
+.seat-highlight-box {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  padding: 1.75rem 2rem;
+  border-radius: 14px;
+  color: white;
+  margin-bottom: 2rem;
+  box-shadow: 0 12px 24px -6px rgba(37, 99, 235, 0.35);
+}
+
+.seat-large-icon {
+  font-size: 3.4rem;
+  opacity: 0.95;
+}
+
+.seat-exact label {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+  opacity: 0.9;
+}
+
+.seat-exact h3 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.desk-code-pill {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.seating-instructions {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background-color: #fffbeb;
+  color: #92400e;
+  padding: 1.1rem 1.4rem;
+  border-radius: 10px;
+  border-left: 4px solid #f59e0b;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.info-icon {
+  font-size: 1.25rem;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+/* =========================================
+   3D CLASSROOM VIEWPORT & ISOMETRIC STYLING
+========================================= */
+.classroom-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.classroom-view-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #f1f5f9;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.view-title-group h3 {
+  font-size: 1.3rem;
+  color: #0f172a;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 4px 0;
+}
+
+.mode-icon.cube {
+  color: #4f46e5;
+}
+
+.view-title-group p {
+  color: #64748b;
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.view-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.view-btn {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: #475569;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.view-btn.active {
+  background: #1e293b;
+  color: #ffffff;
+  border-color: #1e293b;
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.2);
+}
+
+.tilt-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f1f5f9;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: #475569;
+}
+
+.tilt-control input[type="range"] {
+  width: 70px;
+  cursor: pointer;
+}
+
+/* 3D Perspective Canvas */
+.perspective-3d .classroom-viewport {
+  transform-style: preserve-3d;
+  transition: transform 0.4s ease;
+  padding: 30px 10px 40px 10px;
+  background: radial-gradient(circle at 50% 50%, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+}
+
+.plan-2d .classroom-viewport {
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+}
+
+/* Front Blackboard & Stage */
+.stage-front {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  gap: 1.5rem;
+}
+
+.front-board {
+  flex: 1;
+  background: #0f172a;
+  color: #f8fafc;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  border: 4px solid #334155;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2), inset 0 2px 4px rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.entry-archway {
+  background: #ffffff;
+  border: 2px dashed #94a3b8;
+  color: #334155;
+  padding: 0.85rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Rows & Benches */
+.benches-hall {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hall-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.row-tag {
+  width: 55px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #64748b;
+  text-transform: uppercase;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.benches-track {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  flex: 1;
+}
+
+/* 3D Bench Structure */
+.bench-3d-unit {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.perspective-3d .bench-3d-unit {
+  transform: translateZ(10px);
+}
+
+.bench-has-my-seat {
+  z-index: 10;
+}
+
+.bench-surface {
+  background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%);
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 8px;
+  position: relative;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 1fr 6px 1fr;
+  align-items: center;
+  gap: 4px;
+}
+
+.bench-number-badge {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #64748b;
+  color: white;
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+
+.bench-center-divider {
+  width: 2px;
+  height: 80%;
+  background: #cbd5e1;
+  margin: 0 auto;
+}
+
+/* Desks */
+.desk-3d {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 8px 4px;
+  min-height: 58px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.occupied-3d {
+  background: #f8fafc;
+}
+
+.occupied-3d:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+
+.desk-plate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.d-code {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.d-branch {
+  font-size: 0.62rem;
+  background: #e2e8f0;
+  color: #1e293b;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: 700;
+}
+
+/* My Assigned 3D Desk & Hologram Beacon */
+.my-3d-desk {
+  background: #eff6ff !important;
+  border: 2px solid #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25), 0 8px 20px rgba(37, 99, 235, 0.3) !important;
+}
+
+.beacon-container {
+  position: absolute;
+  top: -38px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.beacon-pin {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.5);
+  animation: floatBeacon 2.5s infinite ease-in-out;
+}
+
+@keyframes floatBeacon {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.beacon-ring {
+  width: 24px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(37, 99, 235, 0.3);
+  margin-top: 2px;
+  animation: pulseRing 2s infinite ease-out;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.6);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.beacon-badge {
+  background: #2563eb;
+  color: white;
+  font-size: 0.58rem;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 4px;
+  margin-top: 1px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+/* 3D Bench Legs */
+.bench-legs {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 8px;
+}
+
+.leg {
+  width: 6px;
+  height: 10px;
+  background: #94a3b8;
+  border-radius: 0 0 2px 2px;
+}
+
+/* Legend */
+.view-legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid #f1f5f9;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.legend-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chip-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.my-dot {
+  background: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+}
+
+.candidate-dot {
+  background: #cbd5e1;
+}
+
+.aisle-dot {
+  background: #f1f5f9;
+  border: 1px dashed #94a3b8;
+}
+
+/* Responsive Rules */
+@media (max-width: 860px) {
+  .benches-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .classroom-view-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+  .view-legend {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+  }
+}

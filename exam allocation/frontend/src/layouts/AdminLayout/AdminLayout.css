@@ -1,0 +1,39 @@
+/* ===========================
+   LAYOUT WRAPPER
+=========================== */
+.admin-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+  position: relative;
+}
+
+/* ===========================
+   MAIN CONTENT AREA
+=========================== */
+.main-content {
+  flex: 1;
+  /* Push content exactly the width of the sidebar (260px) */
+  margin-left: 260px; 
+  padding: 32px;
+  background-color: var(--color-bg);
+  min-height: calc(100vh - 72px); /* 100vh minus Navbar height */
+  transition: margin-left var(--transition-normal);
+}
+
+/* ===========================
+   RESPONSIVE LAYOUT
+=========================== */
+@media (max-width: 992px) {
+  .main-content {
+    /* On tablet/mobile, sidebar hides, so content takes full width */
+    margin-left: 0;
+    padding: 24px 16px;
+  }
+}
